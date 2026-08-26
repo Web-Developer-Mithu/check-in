@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHECK-IN | স্মার্ট হাজিরা ও কর্মী ব্যবস্থাপনা প্ল্যাটফর্ম</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/images/logo-icon.png">
+    
+    <!-- Google Fonts for Bengali and English -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#home" class="logo">
+                <img src="assets/images/logo.png" alt="CHECK-IN Logo" class="main-logo-img">
+            </a>
+            
+            <nav class="main-nav">
+                <a href="#home" class="nav-link active">হোম</a>
+                <a href="#features" class="nav-link">ফিচারসমূহ</a>
+                <a href="#solutions" class="nav-link">সমাধান</a>
+                <a href="#pricing" class="nav-link">মূল্য পরিকল্পনা</a>
+                <a href="#resources" class="nav-link">রিসোর্স</a>
+                <a href="#contact" class="nav-link">যোগাযোগ</a>
+            </nav>
+            
+            <div class="header-actions">
+                <div class="lang-selector">
+                    <i class="fa-solid fa-globe"></i>
+                    <span>বাংলা</span>
+                    <i class="fa-solid fa-chevron-down small-icon"></i>
+                </div>
+                <a href="#" class="btn btn-outline">লগইন</a>
+                <a href="#" class="btn btn-primary">ডেমো দেখুন</a>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Overlay -->
+        <div class="mobile-menu-overlay" id="mobileMenu">
+            <div class="mobile-menu-header">
+                <a href="#home" class="logo">
+                    <img src="assets/images/logo.png" alt="CHECK-IN Logo" class="main-logo-img">
+                </a>
+                <button class="close-menu-btn" id="closeMenuBtn">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <nav class="mobile-nav">
+                <a href="#home" class="nav-link active">হোম</a>
+                <a href="#features" class="nav-link">ফিচারসমূহ</a>
+                <a href="#solutions" class="nav-link">সমাধান</a>
+                <a href="#pricing" class="nav-link">মূল্য পরিকল্পনা</a>
+                <a href="#resources" class="nav-link">রিসোর্স</a>
+                <a href="#contact" class="nav-link">যোগাযোগ</a>
+                <div class="mobile-actions">
+                    <a href="#" class="btn btn-outline">লগইন</a>
+                    <a href="#" class="btn btn-primary">ডেমো দেখুন</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="tagline">
+                    <i class="fa-solid fa-star"></i> স্মার্ট প্রতিষ্ঠান, স্মার্ট ব্যবস্থাপনা
+                </div>
+                <h1 class="hero-title">আপনার প্রতিষ্ঠানের হাজিরা, এখন আরও স্মার্ট</h1>
+                <p class="hero-description">CHECK-IN হলো একটি সমন্বিত ডিজিটাল হাজিরা ও কর্মী ব্যবস্থাপনা প্ল্যাটফর্ম যা আপনার প্রতিষ্ঠানের উৎপাদনশীলতা বাড়ায়, খরচ কমায় এবং কর্মী ব্যবস্থাপনাকে করে তোলে স্বয়ংক্রিয় ও কার্যকর।</p>
+                
+                <div class="hero-features">
+                    <div class="hero-feature-item">
+                        <i class="fa-solid fa-check"></i> ক্লাউড ভিত্তিক
+                    </div>
+                    <div class="hero-feature-item">
+                        <i class="fa-solid fa-check"></i> রিয়েল-টাইম সিঙ্ক
+                    </div>
+                    <div class="hero-feature-item">
+                        <i class="fa-solid fa-check"></i> নিরাপদ ও নির্ভরযোগ্য
+                    </div>
+                    <div class="hero-feature-item">
+                        <i class="fa-solid fa-check"></i> সহজ ও ব্যবহারবান্ধব
+                    </div>
+                </div>
+                
+                <div class="hero-buttons">
+                    <a href="#" class="btn btn-primary">ডেমো দেখুন <i class="fa-solid fa-arrow-right" style="margin-left: 8px;"></i></a>
+                    <a href="#" class="btn btn-outline">ফিচারসমূহ দেখুন</a>
+                    <div class="btn-play">
+                        <i class="fa-solid fa-play"></i> ভিডিও দেখুন
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-image-wrapper">
+                <div class="dashboard-live-container">
+                    <img src="assets/images/dashboard.png" alt="Dashboard interface" class="img-dashboard">
+                    <!-- Overlay Logo -->
+                    <div class="dash-overlay-logo">
+                        <img src="assets/images/logo.png" alt="Logo">
+                    </div>
+                    <!-- Overlay Live Badge -->
+                    <div class="dash-overlay-live">
+                        <span class="live-dot"></span> লাইভ ডেটা
+                    </div>
+                    <!-- Scanning line animation -->
+                    <div class="dash-scanner"></div>
+                </div>
+                <img src="assets/images/mobile.png" alt="Mobile interface" class="img-mobile">
+            </div>
+        </div>
+    </section>
+
+    <!-- Trusted By Section -->
+    <section class="trusted-by">
+        <div class="container">
+            <h3 class="trusted-title">বিশ্বস্ত হাজারো প্রতিষ্ঠানের আস্থার নাম</h3>
+            <div class="logo-grid">
+                <div class="brand-logo"><i class="fa-solid fa-building"></i> BRAC</div>
+                <div class="brand-logo"><i class="fa-solid fa-industry"></i> AKIJ GROUP</div>
+                <div class="brand-logo"><i class="fa-solid fa-briefcase"></i> BEXIMCO</div>
+                <div class="brand-logo"><i class="fa-solid fa-car"></i> RUNNER</div>
+                <div class="brand-logo"><i class="fa-solid fa-bolt"></i> RAHIMAFROOZ</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">আমাদের মূল ফিচারসমূহ</h2>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-user-check"></i>
+                    </div>
+                    <h3 class="feature-title">ফেস রিকগনিশন হাজিরা</h3>
+                    <p class="feature-desc">উন্নত প্রযুক্তির ফেস রিকগনিশনের মাধ্যমে দ্রুত ও নিরাপদ হাজিরা।</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-fingerprint"></i>
+                    </div>
+                    <h3 class="feature-title">ফিঙ্গারপ্রিন্ট হাজিরা</h3>
+                    <p class="feature-desc">নিরাপদ ও নির্ভরযোগ্য ফিঙ্গারপ্রিন্ট ডিভাইসের মাধ্যমে হাজিরা।</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-map-location-dot"></i>
+                    </div>
+                    <h3 class="feature-title">GPS ও জিও-ফেন্সিং</h3>
+                    <p class="feature-desc">নির্দিষ্ট স্থানে হাজিরা নিশ্চিত এবং আউটডোর স্টাফদের লোকেশন ট্র্যাকিং।</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-calendar-check"></i>
+                    </div>
+                    <h3 class="feature-title">ছুটি ব্যবস্থাপনা</h3>
+                    <p class="feature-desc">অনলাইনে ছুটি আবেদন, অনুমোদন এবং ব্যালেন্স ট্র্যাকিং।</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+                    <h3 class="feature-title">শিফট ও রোস্টার</h3>
+                    <p class="feature-desc">সহজ শিফট তৈরি, বরাদ্দ এবং রোস্টার ব্যবস্থাপনা করুন।</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-file-invoice-dollar"></i>
+                    </div>
+                    <h3 class="feature-title">পে-স্লিপ ও বেতন</h3>
+                    <p class="feature-desc">অটোমেটেড পে-স্লিপ জেনারেট এবং বেতন বিবরণী।</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-chart-pie"></i>
+                    </div>
+                    <h3 class="feature-title">রিপোর্ট ও অ্যানালিটিক্স</h3>
+                    <p class="feature-desc">বিস্তারিত রিপোর্ট ও বিশ্লেষণ দিয়ে সঠিক সিদ্ধান্ত নিন।</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-bell"></i>
+                    </div>
+                    <h3 class="feature-title">নোটিফিকেশন</h3>
+                    <p class="feature-desc">পুশ নোটিফিকেশন ও এসএমএস অ্যালার্ট।</p>
+                </div>
+            </div>
+            
+            <div class="center-btn">
+                <a href="#" class="btn btn-outline">সব ফিচার দেখুন <i class="fa-solid fa-arrow-right" style="margin-left: 8px;"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Banner -->
+    <section class="stats-banner">
+        <div class="container stats-container">
+            <div class="stat-left">
+                CHECK-IN এর মাধ্যমে<br>আপনার প্রতিষ্ঠানের উন্নয়ন নিশ্চিত
+            </div>
+            
+            <div class="stat-items">
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fa-regular fa-building"></i></div>
+                    <div class="stat-info">
+                        <span class="stat-value">৫,০০০+</span>
+                        <span class="stat-label">সক্রিয় প্রতিষ্ঠান</span>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <div class="stat-info">
+                        <span class="stat-value">৯৯.৯%</span>
+                        <span class="stat-label">আপটাইম নিশ্চিত</span>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fa-solid fa-cloud"></i></div>
+                    <div class="stat-info">
+                        <span class="stat-value">১০০%</span>
+                        <span class="stat-label">ডেটা সুরক্ষা</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Industries Section -->
+    <section id="solutions" class="industries">
+        <div class="container">
+            <h2 class="section-title">সব ধরনের প্রতিষ্ঠানের জন্য উপযুক্ত সমাধান</h2>
+            
+            <div class="industries-scroll">
+                <div class="industry-item">
+                    <i class="fa-solid fa-building"></i>
+                    <span class="industry-label">কর্পোরেট অফিস</span>
+                </div>
+                <div class="industry-item">
+                    <i class="fa-solid fa-landmark"></i>
+                    <span class="industry-label">সরকারি প্রতিষ্ঠান</span>
+                </div>
+                <div class="industry-item">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <span class="industry-label">শিক্ষা প্রতিষ্ঠান</span>
+                </div>
+                <div class="industry-item">
+                    <i class="fa-solid fa-hospital"></i>
+                    <span class="industry-label">হাসপাতাল</span>
+                </div>
+                <div class="industry-item">
+                    <i class="fa-solid fa-shirt"></i>
+                    <span class="industry-label">গার্মেন্টস ও কারখানা</span>
+                </div>
+                <div class="industry-item">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="industry-label">রিটেইল চেইন</span>
+                </div>
+                <div class="industry-item">
+                    <i class="fa-solid fa-hotel"></i>
+                    <span class="industry-label">হোটেল ও রেস্তোরাঁ</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- App & Security Section -->
+    <section id="resources" class="app-security">
+        <div class="container split-grid">
+            
+            <div class="info-card">
+                <div class="info-image">
+                    <i class="fa-solid fa-mobile-screen-button" style="font-size: 80px;"></i>
+                </div>
+                <div class="info-content">
+                    <span class="info-tag">মোবাইল অ্যাপ</span>
+                    <h3 class="info-title">আপনার হাতের মুঠোয় অফিস</h3>
+                    <ul class="info-list">
+                        <li><i class="fa-solid fa-circle-check"></i> চেক-ইন / চেক-আউট</li>
+                        <li><i class="fa-solid fa-circle-check"></i> ছুটি আবেদন</li>
+                        <li><i class="fa-solid fa-circle-check"></i> পে-স্লিপ দেখুন</li>
+                        <li><i class="fa-solid fa-circle-check"></i> শিফট ও রোস্টার</li>
+                    </ul>
+                    <div class="store-buttons">
+                        <div class="store-btn">
+                            <i class="fa-brands fa-google-play"></i>
+                            <div>
+                                <div style="font-size: 8px;">GET IT ON</div>
+                                <div style="font-size: 12px; font-weight: bold;">Google Play</div>
+                            </div>
+                        </div>
+                        <div class="store-btn">
+                            <i class="fa-brands fa-apple"></i>
+                            <div>
+                                <div style="font-size: 8px;">Download on the</div>
+                                <div style="font-size: 12px; font-weight: bold;">App Store</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="info-card">
+                <div class="info-image" style="background:#DBEAFE;">
+                    <i class="fa-solid fa-cloud-arrow-up" style="font-size: 80px; color:#1D4ED8;"></i>
+                </div>
+                <div class="info-content">
+                    <span class="info-tag">ক্লাউড সিকিউরিটি</span>
+                    <h3 class="info-title">ক্লাউড ভিত্তিক নিরাপদ সিস্টেম</h3>
+                    <p style="color:var(--text-muted); margin-bottom: 20px;">আপনার ডেটা নিরাপদ ও সুরক্ষিত রাখতে আমাদের রয়েছে আধুনিক ক্লাউড সার্ভার।</p>
+                    <a href="#" class="btn btn-outline">আরও জানুন <i class="fa-solid fa-arrow-right" style="margin-left: 8px;"></i></a>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">গ্রাহকদের মতামত</h2>
+            
+            <div class="test-grid">
+                <div class="test-card">
+                    <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                    <p class="test-text">"CHECK-IN ব্যবহারের পর আমাদের হাজিরা ও বেতন ব্যবস্থাপনা আরও সহজ ও দ্রুত হয়েছে।"</p>
+                    <div class="test-author">
+                        <img src="assets/images/profile_1.png" alt="Profile" class="author-img">
+                        <div class="author-info">
+                            <h4>মোঃ আরিফুল ইসলাম</h4>
+                            <p>HR Manager, BRAC</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="test-card">
+                    <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                    <p class="test-text">"রিয়েল-টাইম রিপোর্ট এবং রিমোট হাজিরা ব্যবস্থা আমাদের কার্যকারিতা অনেক বাড়িয়েছে।"</p>
+                    <div class="test-author">
+                        <img src="assets/images/profile_2.png" alt="Profile" class="author-img">
+                        <div class="author-info">
+                            <h4>সাদিয়া রহমান</h4>
+                            <p>Admin, Akij Group</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="test-card">
+                    <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                    <p class="test-text">"মোবাইল অ্যাপটি খুব সহজ এবং কার্যকর। আমাদের ফিল্ড স্টাফদের জন্য এটি গেম-চেঞ্জার।"</p>
+                    <div class="test-author">
+                        <img src="assets/images/profile_3.png" alt="Profile" class="author-img">
+                        <div class="author-info">
+                            <h4>ইমরান আহম্মেদ</h4>
+                            <p>Operations Head, RUNNER</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container cta-container">
+            <div class="cta-content">
+                <div class="cta-icon"><i class="fa-regular fa-calendar-check"></i></div>
+                <div class="cta-text">
+                    <h2>আজই CHECK-IN দিয়ে শুরু করুন স্মার্ট ব্যবস্থাপনার নতুন যাত্রা</h2>
+                    <p>ডেমো দেখুন এবং আপনার প্রতিষ্ঠানের জন্য সেরা সমাধান বেছে নিন।</p>
+                </div>
+            </div>
+            <a href="#" class="btn btn-white">ডেমো দেখুন <i class="fa-solid fa-arrow-right" style="margin-left: 8px;"></i></a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="#home" class="footer-logo">
+                        <img src="assets/images/logo.png" alt="CHECK-IN Logo" class="footer-logo-img">
+                    </a>
+                    <p class="footer-desc">স্মার্ট ডিজিটাল হাজিরা ও কর্মী ব্যবস্থাপনা প্ল্যাটফর্ম।</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>পণ্য</h3>
+                    <div class="footer-links">
+                        <a href="#">ফিচারসমূহ</a>
+                        <a href="#">মোবাইল অ্যাপ</a>
+                        <a href="#">ডিভাইস সমন্বয়</a>
+                        <a href="#">প্রাইসিং</a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>সমাধান</h3>
+                    <div class="footer-links">
+                        <a href="#">কর্পোরেট</a>
+                        <a href="#">সরকারি প্রতিষ্ঠান</a>
+                        <a href="#">শিক্ষা প্রতিষ্ঠান</a>
+                        <a href="#">গার্মেন্টস ও কারখানা</a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>কোম্পানি</h3>
+                    <div class="footer-links">
+                        <a href="#">আমাদের সম্পর্কে</a>
+                        <a href="#">ক্যারিয়ার</a>
+                        <a href="#">গোপনীয়তা নীতি</a>
+                        <a href="#">ব্যবহারের শর্তাবলী</a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>যোগাযোগ</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>বাড়ি নং ২৫, রোড নং ০৭, ধানমন্ডি, ঢাকা-১২০৫</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>+880 1234-567890</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>info@check-in.com.bd</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                &copy; ২০২৪ CHECK-IN. সকল অধিকার সংরক্ষিত।
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const closeMenuBtn = document.getElementById('closeMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const mobileNavLinks = document.querySelectorAll('.mobile-nav .nav-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        });
+
+        const closeMenu = () => {
+            mobileMenu.classList.remove('active');
+            document.body.style.overflow = '';
+        };
+
+        closeMenuBtn.addEventListener('click', closeMenu);
+        mobileNavLinks.forEach(link => link.addEventListener('click', closeMenu));
+    </script>
+</body>
+</html>
